@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+
+.env
+.env.*
+!.env.example
+
+state/
+*.log
+
+playwright-report/
+test-results/
